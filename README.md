@@ -29,10 +29,9 @@ This template extends the official `docker/sandbox-templates:claude-code` base i
 ### 1. Build and push to a registry
 
 ```bash
-docker build -t docker.io/<your-org>/sbx-deepseek:v1 --push .
+docker build -t docker.io/dajneem23/sbx-deepseek:v1 --push .
 ```
 
-Replace `<your-org>` with your Docker Hub username or registry path.
 
 ### 2. Store your DeepSeek API key
 
@@ -60,7 +59,7 @@ echo "$DEEPSEEK_API_KEY" | sbx secret set-custom \
 ### 3. Run a sandbox
 
 ```bash
-sbx run --template docker.io/<your-org>/sbx-deepseek:v1 claude
+sbx run --template docker.io/dajneem23/sbx-deepseek:v1 claude
 ```
 
 Claude Code starts inside the sandbox, connected to DeepSeek. Run `/model` to confirm the active model.
