@@ -1,0 +1,9 @@
+# Secrets — never commit your API key
+.env
+
+# Built images
+*.tar
+
+# IDE
+.idea/
+.vscode/
